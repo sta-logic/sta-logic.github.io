@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STA-LOGIC | Projects &amp; Designer &amp; Web Master Tools</title>
+    <meta name="description" content="STA-LOGIC open-source web tools, browser editors, CSS utilities, and AISTA digital art works.">
+    <meta name="author" content="STA-LOGIC">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#000000">
+    <link rel="canonical" href="https://sta-logic.github.io/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sta-logic.github.io/">
+    <meta property="og:site_name" content="STA-LOGIC">
+    <meta property="og:title" content="STA-LOGIC | Projects &amp; Digital Tools">
+    <meta property="og:description" content="STA-LOGIC open-source web tools, browser editors, CSS utilities, and AISTA digital art works.">
+    <meta property="og:image" content="https://sta-logic.github.io/aista-future.webp">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="STA-LOGIC | Projects &amp; Digital Tools">
+    <meta name="twitter:description" content="STA-LOGIC open-source web tools, browser editors, CSS utilities, and AISTA digital art works.">
+    <meta name="twitter:image" content="https://sta-logic.github.io/aista-future.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+    
+  <body>
+    
+  <div id="app" class="container">
+  <a href="https://stalogic.net/" target="_blank" class="card-link">
+    <card data-image="aista-future.webp">
+      <h1 slot="header">AISTA FUTURe<br>Digital Art Works</h1>
+      <p slot="content">Behind the pixels: digital systems built to be felt by people, parsed cleanly by machines, and recognized across every platform.</p>
+    </card>
+  </a>
+  <a href="https://sta-logic.github.io/AISTACKEDIT/" target="_blank" class="card-link">
+    <card data-image="aistackedit.webp">
+      <h1 slot="header">AISTACKEDIT<br>Advanced Editor</h1>
+      <p slot="content">An advanced, zero-install Markdown, HTML, and WYSIWYG editor that runs right in your browser.</p>
+    </card>
+  </a>
+<a href="https://sta-logic.github.io/AISTA-CSS-Scratchpad/" target="_blank" class="card-link">
+    <card data-image="aista-css-scratchpad.webp">
+      <h1 slot="header">AISTA<br>CSS-Scratchpad</h1>
+      <p slot="content">Real-time browser CSS color visualizer, WCAG 2.2 contrast checker, and side-by-side comparison editor.</p>
+    </card>
+  </a>
+  <a href="https://sta-logic.github.io/AISTA-Welcome-Page" target="_blank" class="card-link">
+    <card data-image="aista-welcome-page.webp">
+      <h1 slot="header">AISTA<br>Welcome Page</h1>
+      <p slot="content">A customizable, offline-first New Tab dashboard: your shortcuts, tasks, notes and search in one glass-style page that works without a server and sends none of your data anywhere.</p>
+    </card>
+  </a>
+  <a href="https://sta-logic.github.io/AISTA-Text-Toolkit/" target="_blank" class="card-link">
+    <card data-image="aista-text-toolkit.webp">
+      <h1 slot="header">AISTA<br>Text Toolkit</h1>
+      <p slot="content">30 offline text tools in a single 115 KB HTML file. Instant text cleaning, conversion, formatting, and analysis with no install, build, or internet required.</p>
+    </card>
+  </a>
+  <a href="https://sta-logic.github.io/AISTA-Claude-Cache-Timer/" target="_blank" class="card-link">
+    <card data-image="aista-claude-cache-timer.webp">
+      <h1 slot="header">AISTA <br><span style="font-size:28px;">Claude Cache Timer</span></h1>
+      <p slot="content">Real-time prompt cache countdown band for Claude Code. Shows remaining cache lifetime, cached tokens, and cold-start cost multiplier in a single line above the prompt box.</p>
+    </card>
+  </a>
+</div>
+
+<h1 class="title">Silence is music.</h1>
+
+
+
+
+
+
+
+<!-- sm btns -->
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/vue/2.0.1/vue.min.js'></script><script src="./script.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        document.querySelectorAll(".card-link-popup").forEach(function(a) {
+          a.addEventListener("click", function(e) {
+            e.preventDefault();
+            var popup = (a.getAttribute("data-popup") || "900,700").split(",");
+            var w = parseInt(popup[0], 10) || 900;
+            var h = parseInt(popup[1], 10) || 700;
+            var left = (screen.width - w) / 2;
+            var top = (screen.height - h) / 2;
+            window.open(a.href, "stranzlaterz", "width=" + w + ",height=" + h + ",left=" + left + ",top=" + top + ",toolbar=no,menubar=no,location=no,status=no,scrollbars=yes,resizable=yes");
+          });
+        });
+      });
+    </script>
+
+  </body>
+  
+</html>
